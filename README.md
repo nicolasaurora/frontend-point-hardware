@@ -28,7 +28,7 @@ El dashboard consume endpoints protegidos mediante JWT y muestra:
 
 - React + Vite
 - React Router
-- React Bootstrap y Bootstrap
+- React Bootstrap
 - Context API
 - React Toastify
 - JWT Decode
